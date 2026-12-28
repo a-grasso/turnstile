@@ -39,9 +39,10 @@ test: go test ./...
 ai review:  block=high
 ai secrets: block=medium
 
-# Two built-ins ship: `review` (correctness defects provable from the diff) and
-# `secrets` (credentials about to be published). Override either, or add your
-# own, by dropping a markdown file with frontmatter in:
+# Built-ins ship in modules/: `review` (correctness defects provable from the
+# diff), `secrets` (credentials about to be published), `tests` (tests weakened
+# to make a change pass) and `docs` (documentation the change makes false).
+# Override any, or add your own, by dropping a markdown file with frontmatter in:
 #
 #   .turnstile.d/modules/<name>.md    this repo only
 #   ~/.turnstile/modules/<name>.md    all your repos

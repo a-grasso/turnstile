@@ -90,7 +90,7 @@ ai secrets: block=medium
 
 Repos without one pass straight through. A check with a bracketed scope runs
 only when the change touches a file its globs match; see
-[scoped checks](#scoped-checks-and-the-pass-cache). See [examples/.turnstile](examples/.turnstile)<!--@13caced8-->.
+[scoped checks](#scoped-checks-and-the-pass-cache). See [examples/.turnstile](examples/.turnstile)<!--@b97a9298-->.
 
 For the agent-side half, commit a Claude Code `Stop` hook to the project's
 `.claude/settings.json`, so contributors install nothing for it.
